@@ -20,7 +20,7 @@ from pet_health.clinic import NOW, ROOT
 from pet_health.demo import CatDemo
 from pet_health.graph import PROMPT, build
 from pet_health.knowledge import ChromaKnowledgeRepository
-from pet_health.providers import model
+from pet_health.providers import model, ollama_url
 
 QUESTION = (
     "Can I move Kassandra Helenna's follow-up to Monday December 21, 2026 at 08:00 UTC? "
@@ -74,7 +74,7 @@ def trial(llm, kb, hours, arm, question):
     clinic = ExplanationClinic(hours, arm)
     before = snapshot(clinic)
     trace = []
-    graph = build(llm, clinic, kb, lambda _: False, trace)
+    graph = build(llm, clinic, kb, lambda _: False, trace, historical_eligibility=True)
     started = time.monotonic()
     answer = ""
     calls = []
@@ -123,7 +123,7 @@ def run(provider, folder, resume, explicit=False):
         config = {"model": os.environ["GEMINI_MODEL"]}
     else:
         os.environ["OLLAMA_MODEL"] = "qwen3.5:9b"
-        host = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11435")
+        host = ollama_url()
         with urlopen(host + "/api/tags", timeout=10) as data:
             config = next(
                 m

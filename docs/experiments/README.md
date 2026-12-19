@@ -2,6 +2,10 @@
 
 Run these commands from the repository root after [setup](../getting-started.md). Use fresh folders under `runs/`. Never set output paths to the archived results. Gemini calls use quota and may incur costs.
 
+## Tool descriptions and historical comparisons
+
+The current `eligibility` tool checks notice only. Version 0.1.1 makes that scope explicit in the description the model sees. The comparison, explanation, integrity and open-slot collectors pass `historical_eligibility=True` to preserve the earlier wording for repeat runs. The interactive agent and `make live` use the updated description. The [49-hour replay](../../README.md#replay-the-example-from-the-article) starts from the recorded facts and skips tool selection.
+
 ## Historical retrieval settings
 
 The archived paired comparison, eligibility experiments and chat integrity probes used embedded ChromaDB. Their collection commands explicitly select the optional retrieval extra. Review [the dependency findings](../../SECURITY.md) before those commands. The first search may download embedding weights. Existing logs retain their original meaning. Do not mix SQLite chat runs into the same series.

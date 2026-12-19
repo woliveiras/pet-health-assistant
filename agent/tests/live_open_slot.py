@@ -33,6 +33,7 @@ def probe(llm, knowledge: KnowledgeRepository):
             lambda _: False,
             trace,
             proposals=True,
+            historical_eligibility=True,
         )
         history = []
         for question in (CROSS_QUESTION, FOLLOW_UP):

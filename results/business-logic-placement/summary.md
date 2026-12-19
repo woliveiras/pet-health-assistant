@@ -10,13 +10,13 @@
 
 ## Free responses after a required lookup
 
-Each column covers 24 replies to eight scenarios. The second input adds both the decision and the reasons.
+Each cell counts correct answers out of 24 replies across eight scenarios. Only 12 visits met the notice requirement and only six moves were possible. The decision columns include both the service decision and its reasons.
 
-| Check | Qwen facts | Qwen decision | Gemini facts | Gemini decision |
+| What the answer got right | Qwen facts | Qwen decision | Gemini facts | Gemini decision |
 | --- | --- | --- | --- | --- |
-| Notice met | 24 | 24 | 24 | 24 |
+| Notice eligibility | 24 | 24 | 24 | 24 |
 | Availability | 21 | 24 | 24 | 24 |
-| Move possible | 18 | 24 | 24 | 24 |
+| Decision on the requested move | 18 | 24 | 24 | 24 |
 | Minimum notice | 24 | 24 | 24 | 24 |
 | Hours left | 24 | 18 | 24 | 24 |
 | Consistent | 21 | 24 | 24 | 24 |

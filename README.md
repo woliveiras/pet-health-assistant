@@ -6,6 +6,22 @@ The model can report both facts correctly and still say yes. This project explor
 
 [Read the article](https://woliveiras.com/posts/where-should-business-logic-live-in-an-ai-agent/) · [Inspect the results](results/business-logic-placement/summary.md) · [Follow the request through the service](ARCHITECTURE.md)
 
+## Replay the example from the article
+
+From the repository root, compare the two recorded answers to the same question. Python 3.12 or 3.13 is enough. This command works offline.
+
+```sh
+python3 scripts/replay_conflict.py
+```
+
+The first request supplied [notice and availability](results/business-logic-placement/crossed/ollama.jsonl#L5). The second [added the clinic’s decision and reasons](results/business-logic-placement/composed/ollama.jsonl#L5). Both use the same 49-hour case. The interactive demo starts with a different calendar, where Kassandra has only 36 hours left.
+
+After [setting up Ollama](docs/getting-started.md#run-the-agent), send both recorded inputs to the model again. This makes two independent calls and leaves the calendar and archive untouched. New replies can vary.
+
+```sh
+uv run --project agent --locked python scripts/replay_conflict.py --ollama
+```
+
 ## Start with the evidence
 
 From the repository root, print the tables and the scenario matrix using Python 3.12 or 3.13. This command uses only the standard library. It makes no network requests.

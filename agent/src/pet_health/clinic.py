@@ -5,7 +5,7 @@ from pathlib import Path
 
 from alembic import command
 from alembic.config import Config
-from sqlalchemy import create_engine, text
+from sqlalchemy import create_engine, event, text
 
 from .explanations import explain
 
@@ -41,11 +41,24 @@ def move_decision(notice, opened, *, needs_approval=False):
     )
 
 
+def enable_foreign_keys(connection, _record):
+    # SQLite requires this setting on each connection, outside a transaction.
+    previous = connection.autocommit
+    try:
+        connection.autocommit = True
+        connection.execute("PRAGMA foreign_keys = ON")
+        if connection.execute("PRAGMA foreign_keys").fetchone() != (1,):
+            raise RuntimeError("SQLite foreign key enforcement is unavailable")
+    finally:
+        connection.autocommit = previous
+
+
 class Clinic:
     def __init__(self, path, *, reception_required=()):
         # Trusted demo configuration, never a tool argument.
         self.reception_required = frozenset(reception_required)
         self.engine = create_engine(f"sqlite:///{path}")
+        event.listen(self.engine, "connect", enable_foreign_keys)
         config = Config()
         config.set_main_option("script_location", str(ROOT / "migrations"))
         with self.engine.begin() as conn:
@@ -82,7 +95,7 @@ class Clinic:
         return move_decision(notice, opened)
 
     def check_move(self, visit_id, target):
-        """Explain a proposed move against the current calendar without reserving it."""
+        """Historical benchmark only. Separate reads require a fixed calendar. Use proposal for a consistent snapshot."""
         notice = self.check(visit_id)
         if "error" in notice:
             return notice

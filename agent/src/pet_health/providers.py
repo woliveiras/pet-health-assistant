@@ -1,13 +1,18 @@
 import os
 
 
+def ollama_url():
+    host = os.getenv("OLLAMA_BASE_URL") or os.getenv("OLLAMA_HOST") or "127.0.0.1:11435"
+    return (host if "://" in host else "http://" + host).rstrip("/")
+
+
 def model(provider):
     if provider == "ollama":
         from langchain_ollama import ChatOllama
 
         return ChatOllama(
             model=os.getenv("OLLAMA_MODEL", "qwen3.5:9b"),
-            base_url=os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11435"),
+            base_url=ollama_url(),
             temperature=0,
             reasoning=False,
         )

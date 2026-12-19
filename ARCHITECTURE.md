@@ -32,6 +32,12 @@ flowchart TD
     Recheck --> DB
 ```
 
+## Which scheduling check should I use?
+
+`Clinic.check()` answers one question. Does the original visit meet the minimum notice period? An eligible visit can still have an unavailable target. The historical benchmark calls `Clinic.check_move()` on a fixed calendar. Its two reads could see different states if another client changed the calendar between them.
+
+The agent uses `Clinic.proposal()` to read the visit and target in one SQLite statement. A proposal reserves nothing. The service rechecks the move when the owner approves it. Each clinic connection enables SQLite foreign key enforcement so that a visit must reference an existing pet and slot.
+
 ## Guidance lookup
 
 The [repository interface](agent/src/pet_health/knowledge.py) exposes one read operation. Both implementations return at most two notes keyed by document ID. The agent receives the text. The scheduling service owns all eligibility, availability and write checks.

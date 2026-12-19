@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or its experiments, cite the repository and include the revision you used."
 title: Pet Health Assistant
 type: software
+version: "0.1.1"
 authors:
   - family-names: Oliveira
     given-names: William

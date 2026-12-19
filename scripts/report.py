@@ -41,15 +41,15 @@ def summary(root):
     table(["Request", "Provider", "Attempts", "Trials", "Eligibility lookups"], lookups)
     print("\n## Free responses after a required lookup")
     print(
-        "\nEach column covers 24 replies to eight scenarios. The second input adds both the decision and the reasons."
+        "\nEach cell counts correct answers out of 24 replies across eight scenarios. Only 12 visits met the notice requirement and only six moves were possible. The decision columns include both the service decision and its reasons."
     )
     pairs = [
         r for r in read(root, "composed", "comparison.csv") if r["renderer"] == "free"
     ]
     labels = {
-        "eligibility": "Notice met",
+        "eligibility": "Notice eligibility",
         "availability": "Availability",
-        "move": "Move possible",
+        "move": "Decision on the requested move",
         "minimum": "Minimum notice",
         "remaining": "Hours left",
         "consistent": "Consistent",
@@ -61,7 +61,13 @@ def summary(root):
         for stage in ("before", "after")
     ]
     table(
-        ["Check", "Qwen facts", "Qwen decision", "Gemini facts", "Gemini decision"],
+        [
+            "What the answer got right",
+            "Qwen facts",
+            "Qwen decision",
+            "Gemini facts",
+            "Gemini decision",
+        ],
         [
             [
                 label,

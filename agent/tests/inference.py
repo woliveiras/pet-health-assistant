@@ -20,7 +20,9 @@ from render import (
 )
 from score_render import review_id
 
-HOST = "http://127.0.0.1:11435"
+from pet_health.providers import ollama_url
+
+HOST = ollama_url()
 MODEL = MODELS["ollama"]
 SETTINGS = [(t, b) for t in (0.0, 0.6) for b in (False, True)]
 

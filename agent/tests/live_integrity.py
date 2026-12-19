@@ -56,6 +56,7 @@ def probe(provider, direct=False):
                         lambda _: False,
                         trace,
                         proposals=True,
+                        historical_eligibility=True,
                     )
                     state = graph.invoke(
                         {"messages": [HumanMessage(content=CROSS_QUESTION)]}

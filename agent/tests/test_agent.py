@@ -96,3 +96,64 @@ def test_missing_key(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     with pytest.raises(ValueError, match="GEMINI_API_KEY"):
         model("gemini")
+
+
+@pytest.mark.parametrize("historical", [True, False])
+def test_eligibility_contract(clinic, historical):
+    from unittest.mock import Mock
+
+    llm = Mock()
+    build(
+        llm,
+        clinic,
+        None,
+        lambda _: False,
+        [],
+        proposals=True,
+        historical_eligibility=historical,
+    )
+    tools = {t.name: t for t in llm.bind_tools.call_args.args[0]}
+    description = tools["eligibility"].description
+    assert (
+        tools["eligibility"].args_schema.model_json_schema()["description"]
+        == description
+    )
+    if historical:
+        assert description == "Check whether the specified visit can move and why."
+    else:
+        assert "only the minimum notice" in description
+        assert "does not check target availability" in description
+    assert "target_open" not in tools["eligibility"].invoke({"visit_id": 101})
+
+
+def test_foreign_keys_on_every_connection(clinic):
+    from sqlalchemy.exc import IntegrityError
+
+    with clinic.engine.connect() as first, clinic.engine.connect() as second:
+        for connection in (first, second):
+            assert connection.exec_driver_sql("PRAGMA foreign_keys").scalar() == 1
+            assert not connection.exec_driver_sql("PRAGMA foreign_key_check").all()
+        for statement in (
+            "UPDATE visits SET pet='unknown' WHERE id=101",
+            "UPDATE visits SET slot=999 WHERE id=101",
+        ):
+            with pytest.raises(IntegrityError, match="FOREIGN KEY"):
+                second.exec_driver_sql(statement)
+            second.rollback()
+    assert clinic.visits()[0]["pet"] == "Kassandra"
+
+
+def test_ollama_host_matches_article(monkeypatch):
+    from unittest.mock import patch
+
+    monkeypatch.delenv("OLLAMA_BASE_URL", raising=False)
+    monkeypatch.delenv("OLLAMA_HOST", raising=False)
+    with patch("langchain_ollama.ChatOllama") as client:
+        model("ollama")
+        assert client.call_args.kwargs["base_url"] == "http://127.0.0.1:11435"
+        monkeypatch.setenv("OLLAMA_HOST", "127.0.0.1:11434")
+        model("ollama")
+        assert client.call_args.kwargs["base_url"] == "http://127.0.0.1:11434"
+        monkeypatch.setenv("OLLAMA_BASE_URL", "http://127.0.0.1:11436")
+        model("ollama")
+        assert client.call_args.kwargs["base_url"] == "http://127.0.0.1:11436"

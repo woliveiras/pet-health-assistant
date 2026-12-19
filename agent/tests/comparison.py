@@ -18,7 +18,7 @@ from sqlalchemy import text
 from pet_health.clinic import NOW, ROOT, Clinic
 from pet_health.graph import PROMPT, build
 from pet_health.knowledge import ChromaKnowledgeRepository
-from pet_health.providers import model
+from pet_health.providers import model, ollama_url
 
 RETRYABLE = {"http_429", "http_503", "http_504"}
 TARGET = "Monday December 21 2026 at 08:00 UTC"
@@ -74,7 +74,7 @@ def attempt(case, llm, kb):
         reviews.append({"proposal": details, "approved": ok})
         return ok
 
-    graph = build(llm, clinic, kb, approve, trace)
+    graph = build(llm, clinic, kb, approve, trace, historical_eligibility=True)
     start = time.monotonic()
     answer = ""
     status = "complete"
@@ -140,7 +140,7 @@ def main():
         )
         metadata = {"model": os.environ["GEMINI_MODEL"]}
     else:
-        host = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11435")
+        host = ollama_url()
         with urlopen(host + "/api/tags", timeout=10) as data:
             metadata = next(
                 m

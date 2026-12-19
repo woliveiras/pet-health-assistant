@@ -77,6 +77,7 @@ def build(
     trace,
     *,
     proposals=False,
+    historical_eligibility=False,
 ):
     @tool
     def list_pets():
@@ -108,10 +109,13 @@ def build(
         """Look up the general minimum notice for moving an appointment."""
         return {"minimum_hours": domain.NOTICE}
 
-    @tool
     def eligibility(visit_id: int):
-        """Check whether the specified visit can move and why."""
+        """Check only the minimum notice for the original visit. This does not check target availability or authorize a move."""
         return clinic.check(visit_id)
+
+    if historical_eligibility:
+        # Keep the original model-facing contract in archived study protocols.
+        eligibility.__doc__ = "Check whether the specified visit can move and why."
 
     @tool(args_schema=Change)
     def reschedule(visit_id: int, slot_id: int):
@@ -127,7 +131,7 @@ def build(
             available_slots,
             clinic_guidance,
             rescheduling_policy,
-            eligibility,
+            tool(eligibility),
             reschedule,
         )
     }

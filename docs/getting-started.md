@@ -13,10 +13,12 @@ OLLAMA_HOST=127.0.0.1:11435 ollama serve
 ```
 
 ```sh
-OLLAMA_HOST=127.0.0.1:11435 ollama pull qwen3.5:9b
+export OLLAMA_HOST=http://127.0.0.1:11435
+export OLLAMA_BASE_URL="$OLLAMA_HOST"
+ollama pull qwen3.5:9b
 ```
 
-Override the host or model using the variables in [agent/.env.example](../agent/.env.example).
+Run the article snippet, the replay and the agent in that second terminal. The snippet uses `OLLAMA_HOST`. The project checks `OLLAMA_BASE_URL` first, then `OLLAMA_HOST`, and defaults to port 11435. If Ollama already runs on port 11434, skip the server command and use 11434 in the first export. See [agent/.env.example](../agent/.env.example) for model settings.
 
 ```sh
 uv run --project agent --locked pet-health --provider ollama --trace "Can I reschedule Kassandra's appointment for next Monday?"
