@@ -58,13 +58,19 @@ The CLI supports lookups and rescheduling. It has no real clinic integration, us
 
 - `make audit-core` checks the default dependencies. `make audit-full` includes the optional extra. Both contact the advisory service.
 - `make test-retrieval` exercises both repositories through the graph with scripted tool calls. The embedding model is real. No Gemini key or Ollama server is needed.
-- `make live` uses SQLite unless you pass `KNOWLEDGE=chroma`. This variable is independent of `PROVIDER`.
-
 - `make lint` checks the agent with Ruff and verifies formatting. It also checks the historical Python files for syntax and common errors without rewriting them.
 - `make format` applies safe lint fixes and formatting to the agent.
 - `make check` runs lint and both offline test suites. Live tests are skipped.
+
+### What the live tests cover
+
+The [live tests](../agent/tests/test_live.py) let the model write the final reply. They exercise tool selection and calendar changes on the original two-pet fixture. The [interactive CLI](../agent/src/pet_health/cli.py) sets `proposals=True` and uses the verified scheduling path. A passing live test alone cannot tell you what the CLI would display.
+
+- `make live` uses SQLite unless you pass `KNOWLEDGE=chroma`. This variable is independent of `PROVIDER`.
 - `make live` or `make live PROVIDER=ollama` runs three Ollama scenarios with isolated in-memory calendars and a simulated reviewer. It uses exported environment variables or the local defaults. Model outputs can vary.
 - `make live PROVIDER=gemini` runs the same three scenarios with Gemini and reads credentials from `agent/.env`. These calls use API quota and may incur charges.
+
+In one run, Qwen declined a change with 36 hours left and advised waiting until 48 hours remained. The test passed because the model checked eligibility, mentioned 48 and left the calendar unchanged. Waiting would only reduce the time left. To inspect what reaches the user, follow the [verified proposal and chat tests](experiments/README.md#testing-the-decision-and-its-explanation).
 
 ## Why keep the original experiment?
 

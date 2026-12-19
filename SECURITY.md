@@ -2,6 +2,10 @@
 
 This is a local research application for synthetic records. Do not use it to manage actual health records, expose it as a service or connect it to a clinic. Anyone with local access can read the demo database. The application has no authentication or tenant isolation.
 
+## Dependency decision
+
+Keep SQLite FTS5 as the default. Readers can replay the archived answers and verify the scores without ChromaDB. We retain the optional `retrieval` extra to repeat the historical guidance lookups. Installing it brings in both affected packages. Use a disposable environment with synthetic data if you need that comparison. Run `make setup` to restore the core profile afterward.
+
 ## Dependency review
 
 On December 19, 2026, the core audit reported no known vulnerabilities in 61 packages. The full audit reported eight advisories in 122 packages. All eight apply to packages installed by the optional `retrieval` extra. ChromaDB introduces orjson into this dependency graph. A fresh resolution retained both versions and the audit listed no fixed versions.
@@ -35,4 +39,6 @@ The core audit runs on pushes and pull requests. Scheduled Monday and manual Git
 
 ## Reporting
 
-Send a minimal, redacted description to the maintainer through a private channel. Use GitHub private vulnerability reporting if enabled. Keep credentials, personal records and reproductions containing sensitive material out of public issues.
+Email [contact@woliveiras.com](mailto:contact@woliveiras.com) privately to report a vulnerability in Pet Health Assistant. Include the affected version or commit, the impact you observed and the smallest steps needed to reproduce it with synthetic data.
+
+Remove credentials, personal records and sensitive details from logs before sending them. Keep vulnerability reports out of public issues and pull requests.
