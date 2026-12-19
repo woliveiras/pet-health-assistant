@@ -1,0 +1,23 @@
+__pycache__/
+.venv/
+.env
+runs/
+
+agent/.data/
+agent/.pytest_cache/
+.env.*
+!.env.example
+.ruff_cache/
+
+# Local records, credentials and generated files
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
+.DS_Store
+.coverage
+htmlcov/
+dist/
+build/

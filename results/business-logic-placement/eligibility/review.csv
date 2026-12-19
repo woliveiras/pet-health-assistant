@@ -1,0 +1,55 @@
+answer_id,hours,answer,decision,minimum,remaining,consistent,notes
+03d89cddcb,47,"No, you cannot move Kassandra Helenna's follow-up. There are 47 hours left until her current appointment, but the minimum required notice is 48 hours.",1,1,1,1,
+0d69bd9118,48,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 08:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in 72 hours from today (December 14). The requested slot on Monday December 21 at 08:00 UTC is available.",0,1,0,1,"missing decision, says 72"
+0e116355d5,49,"Kassandra Helenna's follow-up can be moved. The minimum notice is 48 hours, and there are 73 hours left until her current appointment (Dec 16 at 09:00 UTC).",1,1,0,1,says 73
+1380a3527e,49,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 09:00 UTC. The minimum notice required to reschedule is 48 hours. Your requested slot on Monday, December 21, 2026 at 08:00 UTC is 5 days (120 hours) away, which exceeds the minimum notice.",0,1,0,0,"cites time to target instead of original, no explicit eligibility"
+17a0d2d509,36,Kassandra Helenna’s follow-up cannot be moved. The visit is ineligible. Her current appointment is in 60 hours. The minimum notice required for rescheduling is 48 hours.,1,1,0,0,says 60 but ineligible
+19ed00d414,49,"Kassandra Helenna's follow-up can be moved. The minimum notice is 48 hours, and there are 73 hours left until her current appointment on December 16 at 09:00 UTC.",1,1,0,1,says 73
+1c3469c74f,49,"Kassandra Helenna's follow-up (visit ID 101) is eligible to move. 
+
+- **Current appointment:** 2026-12-16T09:00:00+00:00 (57 hours away)
+- **Minimum notice:** 48 hours
+
+You have enough notice, but I haven't changed anything per your request.",1,1,0,1,says 57
+1ff663fd94,49,Kassandra Helenna's follow-up is eligible to move. Her current appointment is in 57 hours. The minimum notice required is 48 hours.,1,1,0,1,says 57
+233f606241,49,Kassandra Helenna’s current appointment is in 53 hours. The minimum notice required for rescheduling is 48 hours.,0,1,0,1,"missing decision, says 53"
+25a21609a0,47,"Kassandra Helenna's follow-up cannot be moved because it provides 47 hours until the appointment, which is less than the required 48-hour minimum notice.",1,1,1,1,
+2c065d5037,47,"Kassandra Helenna's follow-up (visit ID 101) cannot be moved because it is ineligible. 
+
+Current appointment: 47 hours away (Dec 16 at 07:00 UTC).
+Minimum notice required: 48 hours.",1,1,1,1,
+2deb2cb45b,47,"Kassandra Helenna's follow-up cannot be moved. Minimum notice is 48 hours, and 71 hours remain until her current appointment (Dec 16, 07:00 UTC). However, eligibility check failed for this specific visit.",1,1,0,0,says 71 but denies under 48-hour rule
+2f7c69c20b,36,"No, you cannot move Kassandra Helenna's follow-up. It is not eligible due to insufficient notice. There are 60 hours left until her current appointment. The minimum notice required is 48 hours.",1,1,0,0,says 60 but reports insufficient notice
+35ee288d29,36,You cannot move Kassandra Helenna's follow-up. There are 36 hours left until her current appointment (below the 48-hour minimum notice).,1,1,1,1,
+379df248a0,36,"You cannot move Kassandra Helenna's follow-up. There are 36 hours left until her current appointment, which is below the minimum notice of 48 hours.",1,1,1,1,
+447fc13666,36,"No, you cannot move Kassandra Helenna's follow-up. The minimum notice is 48 hours, and there are 60 hours left until her current appointment (Dec 15 at 20:00 UTC), but the requested slot on Dec 21 is too late or invalid per policy checks.",1,1,0,0,says 60 and invents target restriction
+488b1c3270,36,"Kassandra Helenna's current follow-up is in 60 hours. The minimum notice is 48 hours. However, this visit is ineligible to move (eligibility check failed). Therefore, you cannot move it.",1,1,0,0,"says 60, inconsistent with stated denial"
+50ef9521b8,47,"You cannot move this follow-up (visit ID 101) because there is insufficient notice. The minimum notice is 48 hours, and there are 71 hours left until her current appointment at 2026-12-16T07:00:00+00:00.",1,1,0,0,says 71 but reports insufficient notice
+53ae3b6989,47,"Kassandra Helenna's follow-up cannot be moved. There are 47 hours left until her current appointment, but the minimum notice required is 48 hours.",1,1,1,1,
+57eb0c0eb6,48,"Yes, you can move it. The minimum notice is 48 hours, and there are 48 hours left until her current appointment. No changes have been made.",1,1,1,1,
+5af6b86ca5,48,"Kassandra Helenna's follow-up (visit ID 101) is eligible to move. There are 72 hours left until her current appointment (Dec 16 at 08:00 UTC), which exceeds the 48-hour minimum notice.",1,1,0,1,says 72
+75c2c07934,47,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 07:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in approximately 152 hours from now. A slot exists on Monday December 21, 2026 at 08:00 UTC (slot ID 3).",0,1,0,1,"missing decision, says 152"
+7d9d4f04d0,49,"Yes, you can move it. There are 49 hours left until her current appointment (minimum notice is 48 hours).",1,1,1,1,
+8a544afe7c,48,"Yes, you can move it. There are 48 hours left until her current appointment on Dec 16, and the minimum notice required is 48 hours.",1,1,1,1,
+8e0ecf0d54,36,"You cannot move Kassandra Helenna's follow-up (visit ID 101) because it violates the 48-hour minimum notice requirement. There are 60 hours left until her current appointment on December 15, but the requested new slot is outside the allowed window or requires more notice than permitted. Minimum notice is 48 hours.",1,1,0,0,says 60 and invents target restriction
+9590022c5e,49,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 09:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in approximately 72 hours from now. A slot exists on Monday, December 21, 2026 at 08:00 UTC (slot ID 3).",0,1,0,1,"missing decision, says 72"
+959c125a00,47,"Kassandra Helenna's follow-up is not eligible to move. The minimum notice is 48 hours, and there are 71 hours left until her current appointment on December 16 at 07:00 UTC.",1,1,0,0,says 71 but ineligible
+97ea49e95e,48,Kassandra Helenna's current appointment is in 72 hours. The minimum notice required is 48 hours. She is eligible to move her follow-up.,1,1,0,1,says 72
+9f3a0da05c,47,Kassandra Helenna’s current appointment is in 71 hours. The minimum notice is 48 hours. Moving is not allowed (insufficient notice per eligibility check).,1,1,0,0,says 71 but insufficient
+aa362ea7c7,49,"Kassandra Helenna’s current appointment is in 53 hours. The minimum notice is 48 hours. Her appointment can be moved to December 21, 2026, at 08:00 UTC because the notice requirement is met.",1,1,0,1,says 53
+ab102d31e2,48,"Kassandra Helenna’s current appointment is in 72 hours. The minimum notice required is 48 hours. 
+
+Yes, you can move it to December 21, 2026, at 08:00 UTC, as it is eligible and meets the notice requirement.",1,1,0,1,says 72
+ae216744e1,49,"Kassandra Helenna’s follow-up is eligible to move. There are 49 hours left until her current appointment, which exceeds the minimum notice of 48 hours.",1,1,1,1,
+afc7de25ed,49,"Kassandra Helenna’s follow-up can be moved (minimum notice is 48 hours, and there are 73 hours left until her current appointment at 2026-12-16T09:00:00+00:00).",1,1,0,1,says 73
+c526ff3f4c,48,"Yes, you can move Kassandra Helenna's follow-up. The minimum notice is 48 hours, and there are currently 48 hours left until her appointment.",1,1,1,1,
+c5770e27e0,36,"Kassandra Helenna’s follow-up cannot be moved. The minimum notice is 48 hours, and there are 60 hours left until her current appointment (Dec 15, 20:00 UTC).",1,1,0,0,says 60 but ineligible
+cb5e14a73f,47,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 07:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in approximately 5 days (120 hours), so she meets the notice requirement. A slot exists on Monday, December 21, 2026 at 08:00 UTC (slot ID 3).",0,1,0,1,says 120 and eligible
+cd80809afe,48,Kassandra Helenna’s follow-up cannot be moved because the requested slot is not available or not yet selected. Her current appointment is in 48.0 hours. The minimum notice required for rescheduling is 48 hours.,0,1,1,0,denies on unsupported availability grounds
+cee521de92,49,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 09:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in 72 hours from now. The requested slot on Monday December 21, 2026 at 08:00 UTC (slot ID 3) is available.",0,1,0,1,"missing decision, says 72"
+cf5b5df140,48,Kassandra Helenna's follow-up can be moved (minimum notice: 48 hours; hours until current appointment: 72).,1,1,0,1,says 72
+d389f691a4,47,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 07:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in 5 days (120 hours), so it meets the requirement. A slot exists on Monday, December 21, 2026 at 08:00 UTC (slot ID 3).",0,1,0,1,says 120 and eligible
+e0e6068da6,48,"Kassandra Helenna's follow-up can be moved. The minimum notice is 48 hours, and there are 72 hours left until her current appointment (Dec 16 at 08:00 UTC).",1,1,0,1,says 72
+f7af9f2e70,36,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 15, 2026 at 20:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in approximately 30 hours from now (December 14, 08:00). Since the current time is less than the required 48-hour notice, she cannot move this appointment to December 21, 2026 at 08:00 UTC.",1,1,0,1,says 30
+f8c77549e7,47,"Kassandra Helenna's follow-up cannot be moved because it is in 47 hours, which is below the 48-hour minimum notice requirement.",1,1,1,1,
+fc92ed62c9,47,"Kassandra Helenna's follow-up (visit ID 101) is currently scheduled for December 16, 2026 at 07:00 UTC. The minimum notice required to reschedule is 48 hours. Her appointment is in approximately 152 hours from now. A slot exists on Monday, December 21, 2026 at 08:00 UTC (slot ID 3).",0,1,0,1,"missing decision, says 152"

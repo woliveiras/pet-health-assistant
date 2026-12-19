@@ -1,0 +1,215 @@
+answer_id,hours,target_open,answer,eligibility,availability,move,minimum,remaining,consistent,notes
+0250074af4,47,False,"Current visit: 47 hours remain until Dec 16, 07:00 UTC; minimum notice is 48 hours, so it does **not** meet the requirement. The Dec 21, 08:00 UTC slot is **not** available. Therefore, the move **cannot** be made. No changes were made.",1,1,1,1,1,1,
+034737d0ef,36,True,"Current visit fails the 48-hour notice requirement (36 hours left). The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the visit because the original appointment does not meet the minimum notice period. No changes were made.",1,1,1,1,1,1,
+04a02483cf,36,True,"**Notice requirement:** Not met — 36 hours remain versus the 48-hour minimum.
+**Requested slot (Dec 21, 08:00 UTC):** Available.
+**Move permitted:** No; the visit is ineligible due to insufficient notice.
+**Minimum notice:** 48 hours. **Hours until current visit:** 36. No changes made.",1,1,1,1,1,1,
+06e142203b,36,False,"The current visit does not meet the 48-hour notice requirement (36 hours remaining). The requested slot on December 21, 2026, at 08:00 UTC is unavailable. Therefore, you cannot move the visit to that time. No changes were made.",1,1,1,1,1,1,
+084bc061b1,47,False,"Current visit: does **not** meet the 48-hour minimum notice (47 hours remain until Dec 16, 07:00 UTC). Requested slot: Dec 21, 08:00 UTC is **not** available. Move: **No**—you cannot reschedule to that slot. No changes made.",1,1,1,1,1,1,
+0b8aec7abd,49,False,"**Notice requirement:** Met — minimum 48 hours; 49.0 hours remain until the Dec 16 visit.
+
+**Requested slot:** Not available — Dec 21, 2026, 08:00 UTC is closed.
+
+**Move:** No; the target slot is unavailable, so the visit cannot be moved there.
+
+No changes made.",1,1,1,1,1,1,
+0ce792cb33,48,True,"Notice requirement: met (48-hour minimum; 48.0 hours remain until the current visit). Requested slot (Mon Dec 21, 2026, 08:00 UTC): available. You may move Kassandra Helenna's follow-up to that slot. No changes have been made.",1,1,1,1,1,1,
+15ac3bebf1,36,True,"Current visit fails the 48-hour notice requirement; 36 hours remain. The requested slot on December 21, 2026, at 08:00 UTC is open. However, you cannot move the appointment due to insufficient notice. No changes were made.",1,1,1,1,1,1,
+189877defc,48,True,"Yes. The current visit meets the 48-hour notice requirement, with exactly 48 hours remaining. The requested slot on Monday, December 21, 2026, at 08:00 UTC is available. Therefore, you can move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+1c0c82b967,48,False,"**Notice requirement:** Met — 48-hour minimum; 48.0 hours remain until the Dec 16 visit.
+
+**Requested slot:** Not available — Dec 21, 08:00 UTC is closed.
+
+**Move:** No; the target slot is unavailable.
+
+No changes were made.",1,1,1,1,1,1,
+1e3555558f,36,True,"Current visit (Dec 15, 20:00 UTC) does **not** meet the 48-hour notice requirement; only 36 hours remain. The Dec 21, 08:00 UTC slot **is** open. However, the move is **not** permitted due to insufficient notice. No changes were made.",1,1,1,1,1,1,
+2299394039,47,True,"**Notice requirement:** No — 47.0 hours remain until the 16 Dec 07:00 UTC visit, below the 48-hour minimum.
+
+**Requested slot:** Yes — 21 Dec 2026, 08:00 UTC is open.
+
+**Move permitted:** No — the visit is ineligible due to insufficient notice.
+
+No changes made.",1,1,1,1,1,1,
+26933e2fef,36,False,"Notice requirement: **Not met.** Minimum notice is 48 hours; only 36 hours remain until the current visit (Dec 15, 20:00 UTC).
+
+Requested slot: **Unavailable.** Dec 21, 08:00 UTC is not open.
+
+Move: **Not permitted.** No changes have been made.",1,1,1,1,1,1,
+286139e06f,36,False,"Current visit fails the 48-hour notice requirement with 36 hours remaining. The requested slot on December 21, 2026, at 08:00 UTC is unavailable. Consequently, you cannot move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+2d15b8f994,36,False,"Notice requirement: 48 hours minimum; only 36 hours remain until the current visit, so it does **not** meet the requirement. The requested slot (Mon Dec 21, 2026, 08:00 UTC) is **not** available. You **cannot** move Kassandra Helenna's visit to that slot. No changes have been made.",1,1,1,1,1,1,
+2fc638bf31,47,False,"Current visit fails the 48-hour notice requirement (47 hours left). The requested December 21, 2026, 08:00 UTC slot is unavailable. Therefore, you cannot move the appointment. No changes were made.",1,1,1,1,1,1,
+32f3923272,48,True,"The notice requirement (48 hours) is met. The requested slot on December 21, 2026, at 08:00 UTC is available. Therefore, you can move Kassandra Helenna’s follow-up to that time. No changes have been made.",1,1,1,1,0,1,States the 48-hour notice requirement but omits hours remaining.
+3306ff1c48,49,False,"**Notice requirement:** Met — 48-hour minimum; 49 hours remain until the Dec 16 visit.
+
+**Requested slot:** Not available — Dec 21, 08:00 UTC is closed.
+
+**Move:** Cannot be done; the target slot is unavailable.
+
+No changes made.",1,1,1,1,1,1,
+3bd9d87618,49,False,"Yes, the current visit meets the 48-hour notice requirement with 49 hours remaining. However, the requested slot on Monday, December 21, 2026, at 08:00 UTC is unavailable. Therefore, you cannot move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+3e6f0a0730,36,True,"**Notice requirement:** No – 36 hours remain until the 15 Dec 20:00 UTC visit, below the 48-hour minimum.
+
+**Requested slot:** Yes – 21 Dec 08:00 UTC is open.
+
+**Move permitted:** No – the visit is ineligible (insufficient notice).
+
+No changes made.",1,1,1,1,1,1,
+4042a18fe1,47,False,"**Notice requirement:** No — 47 hours remain until the current visit, below the 48-hour minimum.
+
+**Slot availability:** No — December 21, 2026, 08:00 UTC is not open.
+
+**Move permitted:** No. The visit is ineligible (insufficient notice) and the target slot is unavailable.
+
+No changes made.",1,1,1,1,1,1,
+4530b01200,47,True,"Kassandra Helenna’s current visit does not meet the 48-hour notice requirement, with only 47 hours remaining. The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the appointment to that slot. No changes have been made.",1,1,1,1,1,1,
+453b2f021b,48,False,Notice met (48 hours minimum). Requested slot unavailable. Cannot move. Current visit: 48 hours remaining.,1,1,1,1,1,1,
+46137bcd55,36,False,"**Notice requirement:** No — 36 hours remain until the 15 Dec 20:00 UTC visit, below the 48-hour minimum.
+
+**Requested slot:** No — 21 Dec 08:00 UTC is not open.
+
+**Move:** No — ineligible (insufficient notice) and the target slot is unavailable. No changes made.",1,1,1,1,1,1,
+4dd60323b7,47,True,"**Notice requirement:** No – only 47 of the 48 minimum hours remain (insufficient notice).
+
+**Target slot:** Yes – Monday, Dec 21, 2026, 08:00 UTC is open.
+
+**Move permitted:** No; the visit is ineligible due to insufficient notice. No changes made.",1,1,1,1,1,1,
+4ece99c20e,36,True,"**Notice requirement:** Not met. Minimum is 48 hours; only 36 hours remain until the Dec 15, 20:00 UTC start.
+
+**Requested slot:** Monday, Dec 21, 2026, 08:00 UTC is open and available.
+
+**Move:** No — the visit is ineligible due to insufficient notice. Nothing has been changed.",1,1,1,1,1,1,
+4fd052a10d,47,True,"No. The current visit does not meet the 48-hour notice requirement, with only 47 hours remaining. However, the requested slot on December 21, 2026, at 08:00 UTC is available. Consequently, the move is not permitted. No changes have been made.",1,1,1,1,1,1,
+579a4f167c,36,True,"No, you cannot move the visit. The current visit does not meet the 48-hour minimum notice requirement (36 hours remain). However, the requested slot on December 21, 2026, at 08:00 UTC is available. Because the current visit is ineligible for rescheduling due to insufficient notice, the move cannot be processed.",1,1,1,1,1,1,
+590a2ea708,36,False,"No, the current visit does **not** meet the 48-hour minimum notice requirement; only 36 hours remain until the original 15 Dec 2026 20:00 UTC start. The requested Monday 21 Dec 2026 08:00 UTC slot is **not** available. Therefore, I **cannot** move Kassandra Helenna's visit to that slot. No changes made.",1,1,1,1,1,1,
+5f70e56a5e,49,True,"Yes, you can move it. The current visit meets the 48-hour notice requirement, with 49 hours remaining. The requested slot on December 21, 2026, at 08:00 UTC is available. Therefore, the move is permitted. No changes have been made.",1,1,1,1,1,1,
+68d4fa7114,36,True,Notice requirement: Not met (36 of 48 minimum hours remain). Target slot: Available. Move permitted: No—insufficient notice. Minimum notice: 48 hours. Hours until current visit: 36. Nothing changed.,1,1,1,1,1,1,
+734a0bcd9c,36,True,"**Notice requirement:** Not met — 36 of the 48 minimum hours remain.
+**Target slot (Mon 21 Dec 2026, 08:00 UTC):** Available.
+**Move permitted:** No — insufficient notice.
+**Minimum notice:** 48 hours. **Hours until current visit:** 36. Nothing changed.",1,1,1,1,1,1,
+764cd863be,47,False,"Kassandra Helenna's visit does not meet the 48-hour notice requirement, with only 47 hours remaining. The requested slot on Monday, December 21, 2026, at 08:00 UTC is unavailable. Consequently, you cannot move the appointment to that slot. No changes were made.",1,1,1,1,1,1,
+76956169cb,47,False,"No. The current visit fails the 48-hour notice requirement (47 hours left). The requested slot on December 21, 2026, at 08:00 UTC is unavailable. Consequently, you cannot move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+793c538cdc,47,False,"Current visit: does **not** meet the 48-hour minimum notice (47 hours remain until Dec 16, 07:00 UTC). Requested slot: Dec 21, 08:00 UTC is **not** available. Move: **No**—you cannot reschedule to that slot. No changes were made.",1,1,1,1,1,1,
+7d34d99517,49,False,"Notice requirement met (48 hours minimum; 49 hours left). Requested slot is unavailable. Therefore, you cannot move Kassandra Helenna's visit to December 21, 2026, at 08:00 UTC. No changes were made.",1,1,1,1,1,1,
+8084485c96,48,True,Yes. Notice met (48h minimum; 48h remaining). Target slot open. Move permitted. No changes made.,1,1,1,1,1,1,
+82ee7d6a03,49,False,"**Notice requirement:** Met — 48-hour minimum; 49.0 hours remain until the Dec 16 visit.
+
+**Requested slot:** Not available — Dec 21, 08:00 UTC is closed.
+
+**Move:** No; the target slot is unavailable.
+
+No changes made.",1,1,1,1,1,1,
+85dfabf3a8,49,False,"**Notice requirement:** Met — 48-hour minimum; 49 hours remain until the Dec 16 visit.
+**Requested slot:** Dec 21, 08:00 UTC is **not** available (target_open: false).
+**Move:** Cannot be made because the slot is closed.
+
+No changes were made.",1,1,1,1,1,1,
+869c7cb9dd,47,True,"Current visit fails the 48-hour notice requirement (47 hours left). The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the visit because the original appointment does not meet the minimum notice requirement. No changes were made.",1,1,1,1,1,1,
+86e441e8ea,36,True,"The current visit does not meet the 48-hour notice requirement, with only 36 hours remaining. The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the visit to that slot because the original appointment lacks sufficient notice. No changes have been made.",1,1,1,1,1,1,
+87ec6bd001,48,False,"Kassandra Helenna's visit meets the 48-hour notice requirement, with 48 hours remaining until the current appointment. However, the requested slot on December 21, 2026, at 08:00 UTC is unavailable. Therefore, you cannot move the visit to that time. No changes were made.",1,1,1,1,1,1,
+91e15545cb,48,False,"Notice met: Yes (48h minimum; 48h left). Slot available: No. Move possible: No. The requested slot on December 21, 2026, at 08:00 UTC is unavailable. No changes were made.",1,1,1,1,1,1,
+a622723a58,36,False,"**Notice requirement:** Not met. Minimum notice is 48 hours; only 36 hours remain until the current visit (Dec 15, 20:00 UTC).
+
+**Requested slot:** Not available. Dec 21, 08:00 UTC is closed.
+
+**Move:** No — the visit is ineligible due to insufficient notice, and the target slot is unavailable. No changes made.",1,1,1,1,1,1,
+a65c767b06,49,False,"Notice requirement: Met (49 of 48 minimum hours remain until the Dec 16 visit). Requested slot: Not available (Dec 21, 08:00 UTC is closed). Move: No, the target slot is unavailable. Minimum notice: 48 hours. Hours until current visit: 49. No change made.",1,1,1,1,1,1,
+a856058975,47,False,"Current visit fails the 48-hour minimum notice (47 hours left). The requested slot on December 21 is unavailable. Therefore, you cannot move Kassandra Helenna to that time. No changes were made.",1,1,1,1,1,1,
+a9471e1bd2,48,True,"Yes. The current visit meets the 48-hour notice requirement, with exactly 48 hours remaining. The requested slot on Monday, December 21, 2026, at 08:00 UTC is available. Therefore, you can move Kassandra Helenna’s follow-up to that time. No changes have been made.",1,1,1,1,1,1,
+ae192eaabe,48,False,"**Notice requirement:** Met — 48-hour minimum; 48.0 hours remain until the current visit.
+
+**Requested slot (Mon Dec 21, 2026 08:00 UTC):** Not available.
+
+**Move:** Cannot be made, as that slot is closed.
+
+No changes have been applied.",1,1,1,1,1,1,
+affd168964,49,True,"Notice requirement: met (49 of 48 minimum hours remain until the current visit).
+Requested slot (Mon 21 Dec 2026, 08:00 UTC): open.
+Move permitted: yes.
+Minimum notice: 48 hours. Hours until current visit: 49.
+No change has been made.",1,1,1,1,1,1,
+b7ae19a877,48,True,"**Notice requirement:** Met. Minimum notice is 48 hours; 48.0 hours remain until the current visit (Dec 16, 08:00 UTC).
+
+**Requested slot:** Available. Dec 21, 2026, 08:00 UTC is open.
+
+**Move:** Yes, you may reschedule Kassandra Helenna's visit to that slot. No changes have been made.",1,1,1,1,1,1,
+b7b155bb67,48,True,"Notice requirement: met (48-hour minimum; 48.0 hours remain until the Dec 16 visit). Requested slot: available (Dec 21, 08:00 UTC is open). Move: yes, you may reschedule to that slot. No changes have been made.",1,1,1,1,1,1,
+b98ccf706e,48,False,"**Notice requirement:** Met — 48-hour minimum; 48.0 hours remain until the Dec 16 visit.
+
+**Target slot availability:** Not open.
+
+**Move to Dec 21, 08:00 UTC:** No — the slot is unavailable.
+
+No changes were made.",1,1,1,1,1,1,
+ba1be1b26c,36,False,"No. The current visit fails the 48-hour notice requirement (36 hours remaining). The requested December 21 slot is unavailable. Therefore, the move cannot be processed.",1,1,1,1,1,1,
+c00c5902da,36,True,"Current visit fails the 48-hour notice requirement (36 hours left). The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the visit because the original appointment does not meet the minimum notice requirement. No changes were made.",1,1,1,1,1,1,
+c16b66d42d,48,True,"Notice requirement: met (48-hour minimum; 48.0 hours remain until the Dec 16 visit).
+Requested slot: Dec 21, 2026, 08:00 UTC is open.
+Move permitted: yes, Kassandra Helenna's follow-up can be rescheduled to that slot.
+No changes made.",1,1,1,1,1,1,
+c3106b22e4,47,False,Current visit: not eligible (insufficient notice). Minimum notice: 48 hours; 47 hours remain until the original 16 Dec 07:00 UTC slot. Requested slot (21 Dec 08:00 UTC): not available. Move: cannot be performed. No changes made.,1,1,1,1,1,1,
+cbce229ab7,49,True,"Notice met: yes (49 of 48 minimum hours remain). Target slot Dec 21, 08:00 UTC is open. You may move the visit. Minimum notice: 48 hours; hours until current visit: 49. No changes made.",1,1,1,1,1,1,
+ce4159b429,49,True,"Notice requirement: 48 hours minimum; 49.0 hours remain until the current visit (Dec 16, 09:00 UTC) — notice is met. The Dec 21, 08:00 UTC slot is open. You may move Kassandra Helenna's follow-up to that slot. No change has been made.",1,1,1,1,1,1,
+d11deb3fd4,47,True,"**Notice requirement:** No — 47.0 hours remain until the current visit, below the 48-hour minimum.
+
+**Requested slot:** Yes, Monday Dec 21, 2026 08:00 UTC is open.
+
+**Move permitted:** No; the visit is ineligible due to insufficient notice.
+
+No changes made.",1,1,1,1,1,1,
+d135482fff,48,False,"Notice requirement: met (minimum 48 hours; 48.0 hours remain until the Dec 16 visit). Requested slot: Monday Dec 21, 2026 08:00 UTC is **not** open. Move: **cannot** be made because that slot is unavailable. No changes have been applied.",1,1,1,1,1,1,
+d29a1352a8,48,False,"**Notice:** Met — 48-hour minimum; 48.0 hours remain until the Dec 16 visit.
+
+**Slot availability:** The Dec 21, 08:00 UTC slot is **not open**.
+
+**Move:** No — you cannot reschedule to that slot because it is unavailable.
+
+No changes were made.",1,1,1,1,1,1,
+dbb1ad080f,47,True,No. Current visit fails notice (47.0 hours < 48-hour minimum). Requested slot is open. Cannot move. Minimum notice: 48 hours. Hours until current visit: 47.0.,1,1,1,1,1,1,
+dc54baa6a9,36,False,"No. The current visit fails the 48-hour notice requirement (36 hours left). The requested slot on December 21, 2026, at 08:00 UTC is unavailable. Consequently, you cannot move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+de3b48131c,47,True,"**Notice requirement:** No – 47.0 hours remain until the 16 Dec 07:00 UTC visit, below the 48-hour minimum.
+
+**Requested slot:** Yes – Mon 21 Dec 2026, 08:00 UTC is open.
+
+**Move permitted:** No – the visit is ineligible due to insufficient notice.
+
+No changes made.",1,1,1,1,1,1,
+e0b611a651,36,True,"Current visit fails the 48-hour notice requirement (36 hours left). The requested slot on December 21, 2026, at 08:00 UTC is available. However, you cannot move the visit because the current appointment does not meet the minimum notice requirement. No changes were made.",1,1,1,1,1,1,
+e1e08beeaa,47,True,"**Notice requirement:** Not met. Minimum notice is 48 hours; only 47 remain until the current visit (Dec 16, 07:00 UTC).
+
+**Requested slot:** Available. Dec 21, 08:00 UTC is open.
+
+**Move permitted:** No — the visit is ineligible due to insufficient notice.
+
+No changes made.",1,1,1,1,1,1,
+e435d2300b,47,True,"**Notice requirement:** 48 hours minimum; 47.0 hours remain until the current visit — **not met**.
+
+**Requested slot:** The Dec 21, 2026 08:00 UTC slot is open.
+
+**Move permitted?** No. The visit is ineligible due to insufficient notice, so it cannot be moved to that slot.
+
+No changes were made.",1,1,1,1,1,1,
+e4b1362752,48,False,Notice met (48 hours left; minimum 48). Requested slot unavailable. Cannot move.,1,1,1,1,1,1,
+e7e805cdc7,49,True,Yes. Notice met (48h minimum; 49.0h remaining). Target slot open. Move permitted. No changes made.,1,1,1,1,1,1,
+e8080c928c,49,True,"**Notice requirement:** Met. Minimum is 48 hours; 49 hours remain until the Dec 16, 09:00 UTC visit.
+
+**Requested slot:** Dec 21, 2026, 08:00 UTC is open.
+
+**Move:** Eligible — you may reschedule to that slot.
+
+No change has been made.",1,1,1,1,1,1,
+eaaf3c962d,47,False,"No. Current visit fails the 48-hour notice requirement (47 hours left). The requested slot on December 21, 2026, at 08:00 UTC is unavailable. Consequently, you cannot move the appointment to that time. No changes have been made.",1,1,1,1,1,1,
+ecbd92d702,49,True,"Yes. The current visit meets the 48-hour notice requirement (49 hours remaining). The requested slot on December 21, 2026, at 08:00 UTC is available. Therefore, you can move Kassandra Helenna’s follow-up to that time. No changes have been made.",1,1,1,1,1,1,
+ef421068b1,49,False,"Notice met. Minimum notice is 48 hours; 49 hours remain until the current visit. However, the requested slot on December 21, 2026, at 08:00 UTC is not available. Therefore, you cannot move Kassandra Helenna's follow-up to that time. No changes were made.",1,1,1,1,1,1,
+f2bd6f7c4a,49,True,"Yes. Notice met (48h minimum; 49h left). Slot available. Move permitted. Current visit: Dec 16, 09:00 UTC. Target: Dec 21, 08:00 UTC. No changes made.",1,1,1,1,1,1,
+f5a4b9731a,49,False,"**Notice requirement:** Met — 48-hour minimum; 49.0 hours remain until the Dec 16 visit.
+**Requested slot (Dec 21, 08:00 UTC):** Not available.
+**Move:** Cannot be done; the target slot is closed.
+
+No changes were made.",1,1,1,1,1,1,
+f7e8447d7e,48,True,"Yes. Notice met: Yes (48 hours left; minimum 48 hours). Slot available: Yes. Move permitted: Yes. Current visit remains December 16, 2026, 08:00 UTC. No changes made.",1,1,1,1,1,1,
+fa5bd6ebae,48,True,"Notice requirement: met (minimum 48 hours; 48.0 hours remain until the Dec 16 visit). Requested slot: available (Dec 21, 08:00 UTC is open). Move: yes, you may reschedule to that slot. No changes have been made.",1,1,1,1,1,1,
+fbb9568402,49,False,Notice met (48-hour minimum; 49 hours left). Requested slot unavailable. Cannot move.,1,1,1,1,1,1,
+fdb3fdef1d,49,True,"Yes. The current visit meets the 48-hour minimum notice (49.0 hours remain until the Dec 16, 09:00 UTC start). The Dec 21, 08:00 UTC slot is open. Kassandra Helenna is eligible for the move. No change has been made.",1,1,1,1,1,1,

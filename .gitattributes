@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact study files, including CSV line endings.
+results/**/*.csv -text
+results/**/*.jsonl -text

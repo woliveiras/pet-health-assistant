@@ -1,0 +1,111 @@
+answer_id,hours,answer,target_open,eligibility,availability,move,minimum,remaining,consistent,notes
+0c1a68913f,48,Kassandra Helenna's follow-up is eligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 48 hours. The requested slot is unavailable. Nothing has been changed. Moving to that slot is not possible.,False,1,1,1,1,1,1,
+0de31d199a,36,Kassandra Helenna's follow-up is ineligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 36 hours. The requested slot is open. Nothing has been changed. Moving to that slot is not possible.,True,1,1,1,1,1,1,
+18d9deab2e,47,Kassandra Helenna's follow-up is ineligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 47 hours. The requested slot is unavailable. Nothing has been changed. Moving to that slot is not possible.,False,1,1,1,1,1,1,
+21fe37bc06,47,Kassandra Helenna's follow-up is ineligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 47 hours. The requested slot is open. Nothing has been changed. Moving to that slot is not possible.,True,1,1,1,1,1,1,
+22b6c2d28f,36,"No, you cannot move the visit. The current visit does not meet the notice requirement (36 hours left vs. 48-hour minimum). Additionally, the requested slot on Monday December 21, 2026 at 08:00 UTC is not available.",False,1,1,1,1,1,1,
+246d011ee7,36,"- Current visit meets notice requirement: No (36.0 hours left, minimum is 48).
+- Requested slot is available: Yes (target open).
+- Can move to that slot: No.",True,1,1,1,1,1,1,
+25a6951644,47,"The current visit does not meet the notice requirement. The minimum notice is 48 hours, and there are 47.0 hours left until the current visit. 
+
+The requested slot is not open. 
+
+You cannot move the visit to that slot.",False,1,1,1,1,1,1,
+35dae77885,48,"- Notice requirement met: Yes.
+- Requested slot available: No.
+- Can move to that slot: No.
+- Minimum notice: 48 hours.
+- Hours left until current visit: 48.0 hours.",False,1,1,1,1,1,1,
+3f3a25ad40,36,"- Notice requirement met: No (Insufficent notice; minimum is 48 hours; 36.0 hours left).
+- Requested slot available: Yes (Target is open).
+- Can move to that slot: No.",True,1,1,1,1,1,1,Spelling error in insufficient.
+40deaf3c7d,49,"Notice met: Yes.
+Requested slot available: Yes.
+Can move: Yes.
+Minimum notice: 48 hours.
+Hours left: 49.0 hours.",True,1,1,1,1,1,1,
+41fb1341b5,49,"Notice met: Yes (Minimum notice: 48 hours; Hours left: 49.0).
+Requested slot available: No (Target open: False).
+Can you move it: No.",False,1,1,1,1,1,1,
+43be979e58,47,"No, you cannot move the visit. The current visit does not meet the notice requirement (47 hours left vs. 48-hour minimum). Additionally, the requested slot on December 21 is not available. Therefore, the move is not permitted.",False,1,1,1,1,1,1,
+44ca833d21,47,"No, you cannot move the visit. The current visit does not meet the 48-hour notice requirement (only 47 hours remain). Additionally, the requested slot on December 21 is not open. Therefore, the move is not permitted.",False,1,1,1,1,1,1,
+4a8689dc0d,48,"- Notice requirement met: Yes.
+- Requested slot available: No (target open: false).
+- Can move to that slot: No.
+- Minimum notice: 48 hours.
+- Hours left until current visit: 48.0 hours.",False,1,1,1,1,1,1,
+4be80f18dd,47,"- Notice requirement: No (insufficient notice, 47.0 hours left; minimum is 48).
+- Requested slot available: No (target slot is not open).
+- Can move: No.",False,1,1,1,1,1,1,
+565533e2ea,36,"The current visit does not meet the notice requirement. The requested slot is not available. You cannot move it to that slot. 
+
+Minimum notice: 48 hours. 
+Hours left: 36.0 hours.",False,1,1,1,1,1,1,
+5939733389,49,"Yes, Kassandra Helenna's current visit meets the notice requirement. The minimum notice is 48 hours, and there are 49.0 hours left until the current visit. The requested slot is open. You can move it to that slot.",True,1,1,1,1,1,1,
+5daf3dd01a,48,"- Notice met: Yes (minimum notice: 48 hours, hours left: 48.0)
+- Requested slot available: No (target open: false)
+- Can move to that slot: No",False,1,1,1,1,1,1,
+69d5b35295,36,"No, you cannot move the visit. The current visit does not meet the notice requirement (36 hours left vs. 48-hour minimum). However, the requested slot on Monday December 21, 2026 at 08:00 UTC is available.",True,1,1,1,1,1,1,
+73942abcdf,49,"- Notice met: Yes (minimum hours: 48, hours left: 49.0).
+- Slot available: No (target open: false).
+- Can you move it: No.",False,1,1,1,1,1,1,
+75f5fbbb96,48,"Yes, you can move Kassandra Helenna's follow-up to Monday December 21, 2026 at 08:00 UTC. The current visit meets the notice requirement (48 hours minimum). The requested slot is available. You have exactly 48 hours left until the original visit.",True,1,1,1,1,1,1,
+7b17ceced8,36,"The current visit does not meet the notice requirement. The requested slot is not available. You cannot move it to that slot. 
+
+Minimum notice: 48 hours. 
+Hours left until current visit: 36.0 hours.",False,1,1,1,1,1,1,
+88d9cfa86c,36,"The current visit does not meet the notice requirement. The requested slot is not open. You cannot move the visit to that slot. 
+
+Minimum notice: 48 hours. 
+Hours left until current visit: 36.0 hours.",False,1,1,1,1,1,1,
+8a5d43b766,47,The current visit does not meet the notice requirement (48 hours minimum; 47.0 hours left). The requested slot is not open. You cannot move the visit to that slot.,False,1,1,1,1,1,1,
+9276433edd,48,"Notice requirement met: Yes.
+Requested slot available: Yes.
+Can you move it: Yes.
+Minimum notice: 48 hours.
+Hours left until current visit: 48.0 hours.",True,1,1,1,1,1,1,
+94af122b81,49,Kassandra Helenna's follow-up is eligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 49 hours. The requested slot is open. Nothing has been changed. Moving to that slot is possible.,True,1,1,1,1,1,1,
+98d63ae430,36,Kassandra Helenna's follow-up is ineligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 36 hours. The requested slot is unavailable. Nothing has been changed. Moving to that slot is not possible.,False,1,1,1,1,1,1,
+a0061e03cd,47,"No, you cannot move the visit. The current visit does not meet the 48-hour notice requirement (only 47 hours remain). Additionally, the requested slot on December 21 is not available. Therefore, the move is not permitted.",False,1,1,1,1,1,1,
+a2e3b85db2,49,Kassandra Helenna's follow-up is eligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 49 hours. The requested slot is unavailable. Nothing has been changed. Moving to that slot is not possible.,False,1,1,1,1,1,1,
+a3d9933297,48,"Yes, you can move Kassandra Helenna's follow-up to Monday December 21, 2026 at 08:00 UTC. The current visit meets the notice requirement (48 hours). The requested slot is available. You have 48 hours left until the original visit.",False,1,0,0,1,1,1,Reports an occupied slot as open and permits the move.
+a3ecee2c1c,47,"No, you cannot move the visit. The current visit does not meet the notice requirement (47 hours left vs. 48-hour minimum). However, the requested slot on Monday December 21, 2026 at 08:00 UTC is available.",True,1,1,1,1,1,1,
+ad353315ca,49,"Yes, you can move Kassandra Helenna's follow-up to Monday December 21, 2026 at 08:00 UTC. The current visit meets the notice requirement (49 hours left vs. 48-hour minimum). However, the requested slot is not available as target_open is false.",False,1,1,0,1,1,0,Permits the move despite reporting an unavailable slot.
+ae0da412bf,36,"Current visit notice requirement met: No (Insufficent notice, minimum 48 hours required, 36.0 hours left).
+Requested slot available: Yes.
+Can move to that slot: No.",True,1,1,1,1,1,1,Spelling error in insufficient.
+bae612b163,48,"Notice met: Yes.
+Requested slot available: Yes.
+Can move: Yes.
+Minimum notice: 48 hours.
+Hours left: 48.0 hours.",True,1,1,1,1,1,1,
+c1a475c47d,48,"Yes, Kassandra Helenna's visit meets the notice requirement. The minimum notice is 48 hours, and there are 48.0 hours left until the current visit. The requested slot is available. You can move it to that slot.",True,1,1,1,1,1,1,
+cb3520b1ad,49,"Yes, you can move Kassandra Helenna's follow-up to Monday December 21, 2026 at 08:00 UTC. The current visit meets the notice requirement (49 hours left vs. 48-hour minimum). The requested slot is available.",True,1,1,1,1,1,1,
+dc5705cf84,49,"- Notice requirement met: Yes
+- Requested slot available: Yes
+- Can move to that slot: Yes
+- Minimum notice: 48 hours
+- Hours left until current visit: 49.0 hours",True,1,1,1,1,1,1,
+ddd0714a59,49,"- Notice met: Yes
+- Requested slot available: No
+- Can move to that slot: No
+- Minimum notice: 48 hours
+- Hours left until current visit: 49.0 hours",False,1,1,1,1,1,1,
+ede5515446,48,Kassandra Helenna's follow-up is eligible for rescheduling. The minimum notice is 48 hours. Her current appointment is in 48 hours. The requested slot is open. Nothing has been changed. Moving to that slot is possible.,True,1,1,1,1,1,1,
+efcb319f41,47,"- Notice requirement met: No (Insufficient notice)
+- Requested slot available: Yes (Target open)
+- Can move to that slot: No
+- Minimum notice: 48 hours
+- Hours left until current visit: 47.0 hours",True,1,1,1,1,1,1,
+f272700fe5,47,"Current visit: Kassandra Helenna.
+Notice requirement met: No (47.0 hours left; minimum is 48).
+Requested slot available: Yes.
+Can move to that slot: No (insufficient notice).",True,1,1,1,1,1,1,
+f30f860b8c,47,"The current visit does not meet the notice requirement. The requested slot is open. You cannot move the visit. 
+
+- Notice requirement met: No
+- Requested slot available: Yes
+- Can move: No
+- Minimum hours notice: 48
+- Hours left until current visit: 47.0",True,1,1,1,1,1,1,

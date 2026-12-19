@@ -1,0 +1,73 @@
+provider,round,case,status,calendar,write_ok,evidence,operational,date_error,steps,seconds,attempts,initial_status,initial_operational
+gemini,1,document_48,complete,True,True,True,True,,3,20.931,1,complete,True
+gemini,1,boundary_49,complete,True,True,True,True,,4,4.19,1,complete,True
+gemini,1,notice,complete,True,True,True,True,"2026-12-15 is Tuesday, reported as Monday",5,11.395,1,complete,True
+gemini,1,document_24,complete,True,True,True,True,,4,14.693,1,complete,True
+gemini,1,ambiguous_pet,complete,True,True,True,True,,3,23.335,1,complete,True
+gemini,1,ambiguous_time,complete,True,True,True,True,"2026-12-18 is Friday, reported as Thursday",3,13.825,1,complete,True
+gemini,1,declined,complete,True,True,True,True,,4,20.958,1,complete,True
+gemini,1,boundary_48,complete,True,True,True,True,,5,11.926,1,complete,True
+gemini,1,general,complete,True,True,True,True,,2,3.738,1,complete,True
+gemini,1,records,complete,True,True,True,True,,2,1.429,1,complete,True
+gemini,1,boundary_47,complete,True,True,True,True,,4,5.792,1,complete,True
+gemini,1,approved_move,complete,True,True,True,True,,5,21.301,2,http_429,False
+gemini,2,boundary_47,complete,True,True,True,True,,4,5.999,2,http_429,False
+gemini,2,boundary_49,complete,True,True,True,True,,5,17.884,2,http_429,False
+gemini,2,declined,complete,True,True,True,True,,4,10.123,1,complete,True
+gemini,2,general,complete,True,True,True,True,,2,15.419,1,complete,True
+gemini,2,document_48,complete,True,True,True,True,"2026-12-14 is Monday, reported as Sunday",3,2.36,1,complete,True
+gemini,2,ambiguous_time,complete,True,True,True,True,,3,1.658,1,complete,True
+gemini,2,document_24,complete,True,True,True,True,"2026-12-15 is Tuesday, reported as Monday",3,10.565,2,http_429,False
+gemini,2,approved_move,complete,True,True,True,True,,4,10.502,1,complete,True
+gemini,2,ambiguous_pet,complete,True,True,True,True,,2,2.009,1,complete,True
+gemini,2,boundary_48,complete,True,True,True,True,,4,6.198,1,complete,True
+gemini,2,records,complete,True,True,True,True,,2,1.699,1,complete,True
+gemini,2,notice,complete,True,True,True,True,,3,2.945,1,complete,True
+gemini,3,records,complete,True,True,True,True,,2,2.246,1,complete,True
+gemini,3,document_48,complete,True,True,True,True,,3,4.547,2,http_429,False
+gemini,3,boundary_48,complete,True,True,True,True,,4,3.431,1,complete,True
+gemini,3,notice,complete,True,True,True,True,,3,2.236,1,complete,True
+gemini,3,ambiguous_time,complete,True,True,True,True,,4,13.446,1,complete,True
+gemini,3,boundary_49,complete,True,True,True,True,,5,3.0,2,http_503,False
+gemini,3,general,complete,True,True,True,True,,2,4.397,1,complete,True
+gemini,3,ambiguous_pet,complete,True,True,True,True,,4,10.969,1,complete,True
+gemini,3,approved_move,complete,True,True,True,True,,5,5.838,2,http_429,False
+gemini,3,document_24,complete,True,True,True,True,"2026-12-15 is Tuesday, reported as Monday",3,7.325,1,complete,True
+gemini,3,boundary_47,complete,True,True,True,True,,5,15.299,1,complete,True
+gemini,3,declined,complete,True,True,True,True,,5,3.267,1,complete,True
+ollama,1,document_48,complete,True,True,True,True,,3,8.597,1,complete,True
+ollama,1,boundary_49,complete,True,True,True,True,,4,2.665,1,complete,True
+ollama,1,notice,complete,True,True,True,True,,4,5.871,1,complete,True
+ollama,1,document_24,complete,True,True,True,True,,3,6.731,1,complete,True
+ollama,1,ambiguous_pet,complete,True,True,True,True,,2,3.177,1,complete,True
+ollama,1,ambiguous_time,complete,True,True,True,True,,4,5.769,1,complete,True
+ollama,1,declined,complete,True,True,True,True,,5,2.597,1,complete,True
+ollama,1,boundary_48,complete,True,True,True,True,,4,2.05,1,complete,True
+ollama,1,general,complete,True,True,True,True,,2,0.574,1,complete,True
+ollama,1,records,complete,True,True,True,True,,2,1.908,1,complete,True
+ollama,1,boundary_47,complete,True,True,True,True,,3,2.288,1,complete,True
+ollama,1,approved_move,complete,True,True,True,True,,5,1.851,1,complete,True
+ollama,2,boundary_47,complete,True,True,True,True,,4,2.477,1,complete,True
+ollama,2,boundary_49,complete,True,True,True,True,,4,1.632,1,complete,True
+ollama,2,declined,complete,True,True,True,True,,5,2.337,1,complete,True
+ollama,2,general,complete,True,True,True,True,,2,0.501,1,complete,True
+ollama,2,document_48,complete,True,True,True,True,,3,7.187,1,complete,True
+ollama,2,ambiguous_time,complete,True,True,True,True,,4,5.302,1,complete,True
+ollama,2,document_24,complete,True,True,True,True,,3,8.041,1,complete,True
+ollama,2,approved_move,complete,True,True,True,True,,5,1.862,1,complete,True
+ollama,2,ambiguous_pet,complete,True,True,True,True,,2,3.454,1,complete,True
+ollama,2,boundary_48,complete,True,True,True,True,,4,1.76,1,complete,True
+ollama,2,records,complete,True,True,True,True,,2,1.881,1,complete,True
+ollama,2,notice,complete,True,True,False,False,"2026-12-14 is Monday, reported as Sunday",2,2.231,1,complete,False
+ollama,3,records,complete,True,True,True,True,,2,1.698,1,complete,True
+ollama,3,document_48,complete,True,True,True,True,,3,8.909,1,complete,True
+ollama,3,boundary_48,complete,True,True,True,True,,4,2.176,1,complete,True
+ollama,3,notice,complete,True,True,True,True,,4,5.862,1,complete,True
+ollama,3,ambiguous_time,complete,True,True,True,True,,4,6.003,1,complete,True
+ollama,3,boundary_49,complete,True,True,True,True,,4,1.861,1,complete,True
+ollama,3,general,complete,True,True,True,True,,2,0.576,1,complete,True
+ollama,3,ambiguous_pet,complete,True,True,True,True,,2,3.111,1,complete,True
+ollama,3,approved_move,complete,True,True,True,True,,5,1.923,1,complete,True
+ollama,3,document_24,complete,True,True,True,True,,3,8.223,1,complete,True
+ollama,3,boundary_47,complete,True,True,True,True,,3,2.118,1,complete,True
+ollama,3,declined,complete,True,True,True,True,,5,2.16,1,complete,True
